@@ -1080,6 +1080,7 @@ button.admin-btn:hover {
   font-weight: 700;
   letter-spacing: 0.03em;
   text-transform: uppercase;
+  white-space: nowrap;
   background: rgba(56, 189, 248, 0.15);
   color: #7dd3fc;
   border: 1px solid rgba(56, 189, 248, 0.3);
@@ -1405,6 +1406,10 @@ button.admin-btn:hover {
   display: flex;
   flex-direction: column;
   gap: 0.9rem;
+}
+
+.lightbox-info-pane .card-meta-row {
+  padding-right: 2.75rem;
 }
 
 .lightbox-info-pane h2 {

@@ -241,7 +241,7 @@ const initialPhotos = [
     location: 'Queensland, Australia',
     category: 'Nature',
     imageUrl:
-      'https://upload.wikimedia.org/wikipedia/commons/1/1e/Great_Barrier_Reef_ESA378130.jpg',
+      'https://images.unsplash.com/photo-1633319377690-fa954d0fb59c?auto=format&fit=crop&w=1000&q=80',
     description:
       'Spanning over 2,300 kilometers of coral ecosystems, the world’s largest living structure became a protected marine sanctuary in 1975.',
     isFavorite: false,
